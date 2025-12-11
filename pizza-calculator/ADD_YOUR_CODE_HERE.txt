@@ -1,0 +1,6 @@
+Place your pizza calculator HTML file in this folder.
+
+Once added, I can analyze it and help you:
+1. Understand the code structure
+2. Identify what features to preserve
+3. Plan migration to a new platform with AI chat
